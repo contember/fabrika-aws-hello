@@ -1,5 +1,6 @@
-import { defineContract } from '@fabrika/app/contract'
+import { app } from './src/app-kit'
 
-export const contract = defineContract({ app: 'aws-hello', dimensions: {}, actions: {}, roles: {} }, (c) => ({
+// serve takes only the contract the kit built; one from defineContract stops every boot.
+export const contract = app.contract((c) => ({
 	health: c.health('/healthz'),
 }))

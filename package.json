@@ -4,5 +4,8 @@
 	"type": "module",
 	"dependencies": {
 		"@fabrika/app": "0.9.0-dev.55"
+	},
+	"devDependencies": {
+		"@types/bun": "^1.4.3"
 	}
 }
